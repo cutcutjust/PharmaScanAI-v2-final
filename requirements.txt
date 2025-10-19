@@ -1,0 +1,38 @@
+# PharmaScan AI (药典智析) - 依赖项
+# Python 3.10+
+
+# 核心依赖
+paddleocr==3.2.0            # OCR文字识别
+paddlepaddle==3.2.0         # PaddlePaddle深度学习框架
+pymupdf==1.26.4             # PDF处理
+opencv-python==4.12.0.88    # 图像处理核心
+opencv-contrib-python==4.10.0.84  # OpenCV额外模块支持
+numpy==2.2.6                # 数值计算
+pandas==2.3.2               # 数据处理和分析
+pillow==11.3.0              # 图像处理
+openai==1.109.1             # 与阿里云通义千问API兼容的客户端
+requests==2.32.5            # HTTP库
+pyyaml==6.0.2               # YAML解析
+
+# 图像处理相关
+scikit-image==0.25.2        # 高级图像处理
+imageio==2.37.0             # 图像IO
+tifffile==2025.5.10         # TIFF文件支持
+
+# 数据处理相关
+python-dateutil==2.9.0.post0  # 日期时间处理
+pytz==2025.2                # 时区支持
+
+# 工具库
+prettytable==3.16.0         # 表格格式化输出
+pyclipper==1.3.0.post6      # 多边形裁剪算法
+pycryptodome==3.23.0        # 加密功能支持
+
+# 文本矫正相关
+pubchempy==1.0.4            # PubChem数据库接口，用于化学信息矫正
+
+# 系统相关库使用Python标准库，无需安装
+
+# GPU加速 (取消注释以启用)
+# paddlepaddle-gpu==3.2.0   # PaddlePaddle GPU加速版本
+# nvidia-cudnn-cu12==9.9.0.52  # NVIDIA CUDA深度神经网络库
